@@ -1,6 +1,6 @@
 ## Tiago Costa
 
-Third-year Computer Engineering student at FCUL, working towards a career in quantitative research.
+3rd-year Computer Engineering student at FCUL, working towards a career in quantitative research.
 
 Since June 2026 I have been testing trading ideas on futures, forex and crypto data. The main thing I have
 learned is how to test honestly: write the rules and the pass criteria down before running anything, keep a
