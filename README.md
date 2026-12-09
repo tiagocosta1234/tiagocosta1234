@@ -19,10 +19,10 @@ those tests, and my write-ups say so.
   log, failures included, with [the statistics behind my tests](https://github.com/tiagocosta1234/beginner-quant-research/blob/master/docs/statistics.md)
   and [the one idea that held up](https://github.com/tiagocosta1234/beginner-quant-research/tree/master/drift_book),
   rebuilt on free data with one command.
-- Intraday breakouts on futures (private for now): about 3,600 pre-registered breakout variants at the New
-  York, London and Tokyo opens on Nasdaq, S&P 500, gold, silver and crypto, 2019–2026. One rule held up, the
-  Nasdaq-100 opening box at the New York cash open (+0.16 R a trade, 7 of 8 years positive); nothing at the
-  London or Tokyo opens survived costs.
+- [Do intraday breakout strategies work?](https://github.com/tiagocosta1234/session-breakout-research): about 3,800
+  pre-registered breakout variants at the New York, London and Tokyo opens on Nasdaq, S&P 500, DAX, gold, silver and
+  crypto (futures 2019–2026, CFDs 2013–2026). One rule held up, the Nasdaq-100 opening box at the New York cash open
+  (+0.16 R a trade, 7 of 8 years positive); nothing at the London or Tokyo opens survived costs.
 
 ### What I have studied so far
 - **Research design:** pre-registration (rules and pass bars hashed before the run), development and
