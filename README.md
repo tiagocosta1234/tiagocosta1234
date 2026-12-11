@@ -1,46 +1,45 @@
 ## Tiago Costa
 
-3rd-year Computer Engineering student at FCUL, working towards a career in quantitative research.
+**Quantitative research · systematic futures strategies · Python**
 
-Since June 2026 I have been testing trading ideas on futures, forex and crypto data. The main thing I have
-learned is how to test honestly: write the rules and the pass criteria down before running anything, keep a
-test period I never tune on, charge realistic costs, and correct for how many ideas I tried. Most ideas fail
-those tests, and my write-ups say so.
+Computer Engineering student at FCUL (Lisbon). I research systematic trading strategies on futures, with the
+emphasis on whether a result survives scrutiny: hypotheses and pass criteria fixed before any run, test periods
+that are never tuned on, realistic transaction costs, and explicit control for the number of ideas tried.
+Negative results are reported with the same detail as positive ones.
 
-### Projects
-- [edge-or-noise](https://github.com/tiagocosta1234/edge-or-noise): an AI research agent that turns a trading
-  idea written in plain English into exact rules, tests them, and says whether the result is an edge or noise.
-  It is built so the agent cannot overfit: a fixed rule language, held-out data and multiple-testing control.
-- [Do 12-period EMA strategies work on futures?](https://github.com/tiagocosta1234/ema-futures-study):
-  12 EMA strategies on 13 futures (2001–2026), pass criteria written before any run, walk-forward tests and
-  cost stress. Fast EMA systems lose after costs; one slower system passed narrowly and is a candidate to
-  confirm on new data, not a proven edge.
-- [beginner-quant-research](https://github.com/tiagocosta1234/beginner-quant-research): the full five-month
-  log, failures included, with [the statistics behind my tests](https://github.com/tiagocosta1234/beginner-quant-research/blob/master/docs/statistics.md)
-  and [the one idea that held up](https://github.com/tiagocosta1234/beginner-quant-research/tree/master/drift_book),
-  rebuilt on free data with one command.
-- [Do intraday breakout strategies work?](https://github.com/tiagocosta1234/session-breakout-research): about 3,800
-  pre-registered breakout variants at the New York, London and Tokyo opens on Nasdaq, S&P 500, DAX, gold, silver and
-  crypto (futures 2019–2026, CFDs 2013–2026). One rule held up, the Nasdaq-100 opening box at the New York cash open
-  (+0.16 R a trade, 7 of 8 years positive); nothing at the London or Tokyo opens survived costs.
+### Research
 
-### What I have studied so far
-- **Research design:** pre-registration (rules and pass bars hashed before the run), development and
-  untouched test periods, walk-forward testing, single-look tests, disclosing every change made after a result.
-- **Statistics:** bootstrap and permutation tests, Benjamini-Hochberg and Bonferroni corrections, random-walk
-  baselines for win rates and targets, how many trades it takes to tell a small edge from luck.
-- **Costs and execution:** spreads, slippage and fees per market, limit versus market entries and adverse
-  selection, stop and target in the same bar, holding costs (swaps versus futures financing).
-- **Strategy families tested:** opening-range and session breakouts, EMA trend systems, mean reversion,
-  intraday momentum, calendar effects (turn of the month, overnight drift), and machine-learning direction
-  models (gradient boosting on 81 technical and macro features).
-- **What the data said:** almost every fast intraday idea loses after costs; target size changes the win rate,
-  not the edge; filters picked in-sample rarely survive out of sample; the ideas that held up were slow or
-  tied to one market's own open.
+- **[edge-or-noise](https://github.com/tiagocosta1234/edge-or-noise)** · research agent, v1.0 on PyPI
+  (`pip install edge-or-noise`). Turns a strategy idea written in plain English into an exact, locked rule set,
+  tests it on held-out data with multiple-testing control, and returns a verdict: edge or noise. The rule
+  language and the trial log are designed so that the agent itself cannot overfit.
+- **[Intraday session breakouts](https://github.com/tiagocosta1234/session-breakout-research)** · about 3,800
+  pre-registered variants at the New York, London and Tokyo opens on the Nasdaq, S&P 500, DAX, gold, silver and
+  crypto (2013–2026). One rule held up out of sample: the Nasdaq-100 opening range at the New York cash open
+  (+0.16 R per trade, 7 of 8 years positive). Nothing at the London or Tokyo opens survived costs.
+- **[EMA trend systems on futures](https://github.com/tiagocosta1234/ema-futures-study)** · 12 strategies on
+  13 futures markets (2001–2026) with walk-forward testing and cost stress. Fast systems lose after costs; one
+  slower system passed narrowly and is a candidate for confirmation on new data, not a proven edge.
 
-Currently learning: time-series statistics, market microstructure and writing reproducible research code.
+### Methods
 
-Open to internships and always happy to get feedback on my work: you can reach me on
-[LinkedIn](https://www.linkedin.com/in/tiago-costa-5848a9404/).
+- **Research design:** pre-registration (rules and pass bars hashed before the run), development and untouched
+  test periods, walk-forward evaluation, single-look tests, disclosure of every change made after a result.
+- **Statistics:** bootstrap and permutation tests, Bonferroni and Benjamini–Hochberg corrections, random-walk
+  baselines for win rates and targets, sample-size requirements for separating a small edge from luck.
+- **Costs and execution:** per-market spread, slippage and fee models; limit versus market entries and adverse
+  selection; intrabar stop/target ambiguity; futures rolls and financing.
+- **Strategy families:** opening-range and session breakouts, trend following, mean reversion, intraday momentum,
+  calendar effects, and machine-learning direction models (gradient boosting on 81 technical and macro features).
 
-**Tools:** Python, pandas, NumPy, SciPy, scikit-learn, XGBoost, matplotlib, pytest, Pine Script, Git
+### Findings so far
+
+Almost every fast intraday idea loses after costs. Target size changes the win rate, not the edge. Filters chosen
+in-sample rarely survive out of sample. The effects that held up were slow, or tied to one market's own open.
+
+### Stack
+
+Python · pandas · NumPy · SciPy · scikit-learn · XGBoost · pytest · GitHub Actions · local LLMs (Ollama)
+
+Open to quantitative research and software engineering internships.
+[LinkedIn](https://www.linkedin.com/in/tiago-costa-5848a9404/)
