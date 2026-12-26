@@ -21,6 +21,12 @@ Negative results are reported with the same detail as positive ones.
   13 futures markets (2001–2026) with walk-forward testing and cost stress. Fast systems lose after costs; one
   slower system passed narrowly and is a candidate for confirmation on new data, not a proven edge.
 
+### Software
+
+- **[No Middleman](https://tiagocosta1234.github.io/no-middleman/)** · direct booking site for a family with three
+  apartments in Lagos, Portugal, with prices, replies in three languages, checks against double bookings and
+  drawings of the real buildings. [Code](https://github.com/tiagocosta1234/no-middleman).
+
 ### Methods
 
 - **Research design:** pre-registration (rules and pass bars hashed before the run), development and untouched
