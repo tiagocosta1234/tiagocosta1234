@@ -13,6 +13,9 @@ Negative results are reported with the same detail as positive ones.
   (`pip install edge-or-noise`). Turns a strategy idea written in plain English into an exact, locked rule set,
   tests it on held-out data with multiple-testing control, and returns a verdict: edge or noise. The rule
   language and the trial log are designed so that the agent itself cannot overfit.
+- **[Two billion intraday strategies, zero edges](https://github.com/tiagocosta1234/billion-strategies)** ·
+  2,057,965,056 intraday rules on 8 markets with 13 years of minute data, and the same search on shuffled, fake
+  markets. After correcting for the number of tries, no rule held up. A study of how backtests mislead.
 - **[Intraday session breakouts](https://github.com/tiagocosta1234/session-breakout-research)** · about 3,800
   pre-registered variants at the New York, London and Tokyo opens on the Nasdaq, S&P 500, DAX, gold, silver and
   crypto (2013–2026). One rule held up out of sample: the Nasdaq-100 opening range at the New York cash open
